@@ -1,0 +1,148 @@
+{
+  "tasks": [
+    {
+      "id": "task-ready-1",
+      "state": "Ready",
+      "lists": [
+        {
+          "id": "list-1",
+          "title": "Set up project structure",
+          "description": "Initialize the project with proper folder structure and dependencies",
+          "isStatus": false,
+          "priority": "high",
+          "createdAt": "2025-11-24T10:00:00Z",
+          "tags": ["setup", "initialization"]
+        },
+        {
+          "id": "list-2",
+          "title": "Design database schema",
+          "description": "Create database tables and relationships for the application",
+          "isStatus": false,
+          "priority": "medium",
+          "createdAt": "2025-11-24T10:15:00Z",
+          "tags": ["database", "design"]
+        },
+        {
+          "id": "list-3",
+          "title": "Create user authentication flow",
+          "description": "Implement login, registration, and password reset functionality",
+          "isStatus": true,
+          "priority": "high",
+          "createdAt": "2025-11-24T10:30:00Z",
+          "tags": ["authentication", "security"]
+        },
+        {
+          "id": "list-4",
+          "title": "Plan API endpoints",
+          "description": "Document all REST API endpoints and their specifications",
+          "isStatus": false,
+          "priority": "medium",
+          "createdAt": "2025-11-24T11:00:00Z",
+          "tags": ["api", "documentation"]
+        }
+      ]
+    },
+    {
+      "id": "task-inprogress-1",
+      "state": "inProgress",
+      "lists": [
+        {
+          "id": "list-5",
+          "title": "Implement user dashboard",
+          "description": "Create the main dashboard with user statistics and recent activities",
+          "isStatus": false,
+          "priority": "high",
+          "createdAt": "2025-11-24T09:00:00Z",
+          "tags": ["frontend", "dashboard"]
+        },
+        {
+          "id": "list-6",
+          "title": "Build notification system",
+          "description": "Develop real-time notifications for user actions and system events",
+          "isStatus": true,
+          "priority": "medium",
+          "createdAt": "2025-11-24T09:30:00Z",
+          "tags": ["notifications", "real-time"]
+        },
+        {
+          "id": "list-7",
+          "title": "Integrate payment gateway",
+          "description": "Add Stripe/PayPal integration for subscription payments",
+          "isStatus": false,
+          "priority": "high",
+          "createdAt": "2025-11-24T10:45:00Z",
+          "tags": ["payment", "integration"]
+        }
+      ]
+    },
+    {
+      "id": "task-review-1",
+      "state": "Review",
+      "lists": [
+        {
+          "id": "list-8",
+          "title": "Code review for auth module",
+          "description": "Review authentication module code for security and best practices",
+          "isStatus": true,
+          "priority": "high",
+          "createdAt": "2025-11-23T14:00:00Z",
+          "tags": ["review", "security", "authentication"]
+        },
+        {
+          "id": "list-9",
+          "title": "Test drag and drop functionality",
+          "description": "Perform comprehensive testing of the drag and drop feature",
+          "isStatus": false,
+          "priority": "medium",
+          "createdAt": "2025-11-23T15:30:00Z",
+          "tags": ["testing", "ui", "drag-drop"]
+        },
+        {
+          "id": "list-10",
+          "title": "Performance optimization review",
+          "description": "Analyze and optimize application performance bottlenecks",
+          "isStatus": false,
+          "priority": "medium",
+          "createdAt": "2025-11-23T16:00:00Z",
+          "tags": ["performance", "optimization"]
+        }
+      ]
+    },
+    {
+      "id": "task-done-1",
+      "state": "Done",
+      "lists": [
+        {
+          "id": "list-11",
+          "title": "Setup development environment",
+          "description": "Configure development tools, IDE settings, and project dependencies",
+          "isStatus": true,
+          "priority": "high",
+          "createdAt": "2025-11-22T09:00:00Z",
+          "completedAt": "2025-11-22T17:00:00Z",
+          "tags": ["setup", "development"]
+        },
+        {
+          "id": "list-12",
+          "title": "Create responsive layout",
+          "description": "Design and implement mobile-responsive UI components",
+          "isStatus": true,
+          "priority": "medium",
+          "createdAt": "2025-11-22T10:00:00Z",
+          "completedAt": "2025-11-23T12:00:00Z",
+          "tags": ["responsive", "ui", "mobile"]
+        },
+        {
+          "id": "list-13",
+          "title": "Configure CI/CD pipeline",
+          "description": "Set up automated testing, building, and deployment pipeline",
+          "isStatus": true,
+          "priority": "high",
+          "createdAt": "2025-11-21T14:00:00Z",
+          "completedAt": "2025-11-22T16:30:00Z",
+          "tags": ["cicd", "automation", "deployment"]
+        }
+      ]
+    }
+  ]
+}
