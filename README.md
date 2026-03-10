@@ -1,3 +1,11 @@
+This project serves as a technical case study on state scalability. It features two complete implementations of a To-Do tracker within a single application, accessible via dedicated routes:
+
+## React-Core Route: 
+Implements task logic using useState, useContext, and native hooks. Ideal for understanding the limits of prop drilling.
+
+## Redux-RTK Route: 
+Implements enterprise-grade state management using @reduxjs/toolkit, showcasing Slices, Middleware, and Normalized state.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
